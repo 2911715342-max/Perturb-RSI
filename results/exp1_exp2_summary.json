@@ -1,0 +1,2011 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "budget": 32,
+  "summary_table": {
+    "Control-Mean": {
+      "all_gene_pearson": {
+        "mean": 0.9418831965055456,
+        "std": 0.003932786042212181,
+        "values": [
+          0.9482891519373656,
+          0.9389603027697561,
+          0.9426014802665843,
+          0.9385688376470942,
+          0.9409962099069284
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "systema_pearson": {
+        "mean": -0.09096472472240677,
+        "std": 0.07433369554841894,
+        "values": [
+          -0.04974596792797231,
+          -0.05667660541379477,
+          -0.12126145496121785,
+          -0.020598130920933544,
+          -0.20654146438811538
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": -0.07227408033793928,
+        "std": 0.05274948697284332,
+        "values": [
+          -0.09996425816422695,
+          -0.07043991567815107,
+          -0.05102684659472658,
+          -0.14031831545264575,
+          0.00037893420005389943
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "de_mse": {
+        "mean": 0.4324642847855321,
+        "std": 0.019571291137976777,
+        "values": [
+          0.41001440998806854,
+          0.45899727677028795,
+          0.43268022597424044,
+          0.4177676917360585,
+          0.4428618194590049
+        ]
+      }
+    },
+    "Systematic-Shift": {
+      "all_gene_pearson": {
+        "mean": 0.9486695192681964,
+        "std": 0.003942039955144351,
+        "values": [
+          0.9534740017320874,
+          0.9458586953366144,
+          0.95095128027302,
+          0.9436310429010181,
+          0.949432576098242
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.5940162355812465,
+        "std": 0.05366804775338934,
+        "values": [
+          0.5493918102225746,
+          0.5916000595420632,
+          0.63005928950484,
+          0.5356233612255596,
+          0.6634066574111951
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.695355852615066,
+        "std": 0.033218502749961624,
+        "values": [
+          0.6735888758717866,
+          0.7153160745324617,
+          0.6766002471097311,
+          0.6670463221420031,
+          0.7442277434193479
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.49267661854742695,
+        "std": 0.0856334527543926,
+        "values": [
+          0.42519474457336254,
+          0.4678840445516645,
+          0.5835183318999491,
+          0.40420040030911614,
+          0.5825855714030425
+        ]
+      },
+      "systema_pearson": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.8274285714285714,
+        "std": 0.024146660731658033,
+        "values": [
+          0.8114285714285715,
+          0.8099999999999999,
+          0.8285714285714285,
+          0.8185714285714284,
+          0.8685714285714285
+        ]
+      },
+      "de_mse": {
+        "mean": 0.34544568131036457,
+        "std": 0.01569866859095328,
+        "values": [
+          0.3284106173916877,
+          0.3696644178808657,
+          0.3379031981775289,
+          0.3507289455830069,
+          0.34052122751873365
+        ]
+      }
+    },
+    "Ridge-Linear": {
+      "all_gene_pearson": {
+        "mean": 0.9341966488480022,
+        "std": 0.00546584081349256,
+        "values": [
+          0.9367913714157826,
+          0.9386079855721821,
+          0.9382199378811176,
+          0.9258272356944174,
+          0.9315367136765117
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.4432751244467411,
+        "std": 0.04293664701932402,
+        "values": [
+          0.4147428185453977,
+          0.4711436137916562,
+          0.4787695546358888,
+          0.3816046650876297,
+          0.47011497017313325
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.5518147441499017,
+        "std": 0.050789889090942814,
+        "values": [
+          0.5630953462125995,
+          0.5743718839035896,
+          0.49560353934209717,
+          0.506999737593754,
+          0.6190032136974679
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.3347355047435806,
+        "std": 0.08411395918630507,
+        "values": [
+          0.2663902908781958,
+          0.36791534367972273,
+          0.46193556992968043,
+          0.25620959258150533,
+          0.32122672664879875
+        ]
+      },
+      "systema_pearson": {
+        "mean": 0.06559840366231155,
+        "std": 0.04323643182152903,
+        "values": [
+          0.1093576183463908,
+          0.09149033338208748,
+          0.08730273258981626,
+          0.03106306584647636,
+          0.008778268146786889
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.7488571428571429,
+        "std": 0.03827131925542965,
+        "values": [
+          0.7285714285714285,
+          0.7828571428571428,
+          0.7928571428571428,
+          0.7014285714285714,
+          0.7385714285714284
+        ]
+      },
+      "de_mse": {
+        "mean": 0.37330664730975677,
+        "std": 0.02390884453664109,
+        "values": [
+          0.35869073173397553,
+          0.3713718218799031,
+          0.342786885812202,
+          0.4007078335018086,
+          0.39297596362089476
+        ]
+      }
+    },
+    "Seed-H0": {
+      "all_gene_pearson": {
+        "mean": 0.9442848481244939,
+        "std": 0.005300752999149271,
+        "values": [
+          0.9498413139691925,
+          0.9430678295058633,
+          0.9468459363859514,
+          0.9358511772091882,
+          0.9458179835522745
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.48882605777274224,
+        "std": 0.05058274532834008,
+        "values": [
+          0.47796878959626116,
+          0.5024779923978151,
+          0.48782659002786444,
+          0.41747425129463334,
+          0.558382665547137
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.5328787230552974,
+        "std": 0.06272366416276898,
+        "values": [
+          0.5413981687005948,
+          0.5477600483358491,
+          0.44191537856099483,
+          0.5172316947123572,
+          0.6160883249666911
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.44477339249018694,
+        "std": 0.08404116409085803,
+        "values": [
+          0.4145394104919277,
+          0.4571959364597809,
+          0.5337378014947339,
+          0.31771680787690937,
+          0.500677006127583
+        ]
+      },
+      "systema_pearson": {
+        "mean": 0.15806458365255577,
+        "std": 0.042684638909054794,
+        "values": [
+          0.2243395016650896,
+          0.13890019071031076,
+          0.1667183812726082,
+          0.10898623367631695,
+          0.15137861093845342
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": 0.3729756524393384,
+        "std": 0.10175322935449187,
+        "values": [
+          0.32453244361905337,
+          0.26706331316894716,
+          0.4982860178242309,
+          0.3109273235494983,
+          0.4640691640349624
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.7808571428571429,
+        "std": 0.029616597663183017,
+        "values": [
+          0.7885714285714286,
+          0.7942857142857143,
+          0.8014285714285715,
+          0.7285714285714285,
+          0.7914285714285713
+        ]
+      },
+      "de_mse": {
+        "mean": 0.328221983380124,
+        "std": 0.027503468611391416,
+        "values": [
+          0.3064352906748394,
+          0.3437224069314885,
+          0.3140169662025306,
+          0.36928248588800017,
+          0.30765276720376117
+        ]
+      }
+    },
+    "random_search": {
+      "all_gene_pearson": {
+        "mean": 0.9628189373706098,
+        "std": 0.005517199425008522,
+        "values": [
+          0.9651058960812752,
+          0.954190523912796,
+          0.9686658219823671,
+          0.9610951948426874,
+          0.9650372500339228
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.8292590726433626,
+        "std": 0.03463108373394725,
+        "values": [
+          0.7930222391225313,
+          0.7921130540408673,
+          0.8441088263541058,
+          0.8492861399767627,
+          0.8677651037225458
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.933949669670227,
+        "std": 0.050067833742274345,
+        "values": [
+          0.9197946580452652,
+          0.9724920743754784,
+          0.8523759846782207,
+          0.9574502468475209,
+          0.9676353844046497
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.7245684756164983,
+        "std": 0.08755797057857795,
+        "values": [
+          0.6662498201997976,
+          0.6117340337062563,
+          0.8358416680299913,
+          0.7411220331060043,
+          0.7678948230404415
+        ]
+      },
+      "systema_pearson": {
+        "mean": 0.7002953308781735,
+        "std": 0.03703693165121435,
+        "values": [
+          0.6791530012821997,
+          0.6743506967325701,
+          0.667023301873315,
+          0.7365376130622777,
+          0.7444120414405048
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": 0.34289705696987804,
+        "std": 0.29359450196303527,
+        "values": [
+          0.36384469910656303,
+          -0.08472545901004301,
+          0.7433952569130069,
+          0.32282052137888406,
+          0.3691502664609791
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.8825714285714286,
+        "std": 0.025302254477272437,
+        "values": [
+          0.8457142857142858,
+          0.8671428571428572,
+          0.9057142857142857,
+          0.8985714285714287,
+          0.8957142857142858
+        ]
+      },
+      "de_mse": {
+        "mean": 0.20729499522728748,
+        "std": 0.037289476530884734,
+        "values": [
+          0.20671676501560712,
+          0.2661004069740157,
+          0.1630391773661574,
+          0.19543937895043534,
+          0.20517924783022193
+        ]
+      },
+      "best_val_score": {
+        "mean": 0.8144564546487896,
+        "std": 0.0433635417382409
+      },
+      "accepted_count_mean": 4.2,
+      "improvement_count_mean": 4.2,
+      "rejected_audit_count_mean": 0.0
+    },
+    "greedy_single_loop": {
+      "all_gene_pearson": {
+        "mean": 0.9622423594811238,
+        "std": 0.006984468642145846,
+        "values": [
+          0.9699527108519226,
+          0.955076410766084,
+          0.966399053812552,
+          0.9651834367017279,
+          0.9546001852733325
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.7897074216751114,
+        "std": 0.09922037982810669,
+        "values": [
+          0.8502960396972942,
+          0.8260864605280714,
+          0.8018914832758989,
+          0.8540408131517475,
+          0.6162223117225452
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.873474312957341,
+        "std": 0.11219165741135566,
+        "values": [
+          0.9503214689545934,
+          0.9559831854663562,
+          0.8078870691928709,
+          0.9468743616057529,
+          0.7063054795671311
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.7059405303928821,
+        "std": 0.10669483651480496,
+        "values": [
+          0.7502706104399952,
+          0.6961897355897868,
+          0.7958958973589269,
+          0.7612072646977419,
+          0.5261391438779596
+        ]
+      },
+      "systema_pearson": {
+        "mean": 0.6135543734067521,
+        "std": 0.21465301563709602,
+        "values": [
+          0.7590771616170257,
+          0.6820301123445275,
+          0.6471444971604338,
+          0.7414140697152998,
+          0.23810602619647428
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": 0.47859865552733727,
+        "std": 0.16410037447253156,
+        "values": [
+          0.33074657460351775,
+          0.4941881294279516,
+          0.751863955110915,
+          0.4304317945440944,
+          0.3857628239502074
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.8811428571428573,
+        "std": 0.02209441706192139,
+        "values": [
+          0.8885714285714286,
+          0.8928571428571429,
+          0.8642857142857142,
+          0.9071428571428573,
+          0.852857142857143
+        ]
+      },
+      "de_mse": {
+        "mean": 0.2217785353852247,
+        "std": 0.049981366837718234,
+        "values": [
+          0.18616550432248444,
+          0.27250720344260254,
+          0.18155712012630879,
+          0.18840784624346846,
+          0.2802550027912593
+        ]
+      },
+      "best_val_score": {
+        "mean": 0.8070024127910639,
+        "std": 0.07389401713370435
+      },
+      "accepted_count_mean": 11.4,
+      "improvement_count_mean": 8.6,
+      "rejected_audit_count_mean": 0.0
+    },
+    "archive_no_meta": {
+      "all_gene_pearson": {
+        "mean": 0.9640861877379253,
+        "std": 0.004680306676320974,
+        "values": [
+          0.969117639685401,
+          0.9568938406983136,
+          0.9671941639236226,
+          0.963129056232824,
+          0.964096238149465
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.827935931283414,
+        "std": 0.01815083864849897,
+        "values": [
+          0.8434483741185916,
+          0.8160406737484512,
+          0.8020157031828224,
+          0.8418358755198139,
+          0.836339029847391
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.9199301358935207,
+        "std": 0.07252691600928719,
+        "values": [
+          0.9487073920907765,
+          0.9674967966182996,
+          0.791319111403172,
+          0.9414174218588707,
+          0.9507099574964847
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.7359417266733074,
+        "std": 0.05297577196811706,
+        "values": [
+          0.738189356146407,
+          0.6645845508786031,
+          0.8127122949624728,
+          0.742254329180757,
+          0.721968102198297
+        ]
+      },
+      "systema_pearson": {
+        "mean": 0.7022075917839306,
+        "std": 0.03659248000318006,
+        "values": [
+          0.7445329662819381,
+          0.7110753559694596,
+          0.6438649123864242,
+          0.711099203195302,
+          0.700465521086529
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": 0.3965791995681672,
+        "std": 0.21952042090920912,
+        "values": [
+          0.1979713331733755,
+          0.18875873307350238,
+          0.7192873437200032,
+          0.47363409890603675,
+          0.4032444889679179
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.8828571428571429,
+        "std": 0.004285714285714291,
+        "values": [
+          0.8785714285714287,
+          0.8785714285714284,
+          0.8885714285714286,
+          0.8842857142857143,
+          0.8842857142857142
+        ]
+      },
+      "de_mse": {
+        "mean": 0.1949086653964657,
+        "std": 0.027563679344962476,
+        "values": [
+          0.1880746689574438,
+          0.2302758198060755,
+          0.15427177100622477,
+          0.19805543856274485,
+          0.20386562864983948
+        ]
+      },
+      "best_val_score": {
+        "mean": 0.8285331739348247,
+        "std": 0.03460693630393327
+      },
+      "accepted_count_mean": 14.2,
+      "improvement_count_mean": 7.8,
+      "rejected_audit_count_mean": 0.0
+    },
+    "perturb_rsi": {
+      "all_gene_pearson": {
+        "mean": 0.963733368398802,
+        "std": 0.0043322538525872424,
+        "values": [
+          0.9679991896772508,
+          0.9572347031754767,
+          0.9671983437364985,
+          0.9640864995175623,
+          0.962148105887222
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.835141145320405,
+        "std": 0.0230414077377811,
+        "values": [
+          0.8281125048730724,
+          0.8400945048050966,
+          0.8237652971082544,
+          0.8721141227297916,
+          0.8116192970858094
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.9187235673774664,
+        "std": 0.04768892309821373,
+        "values": [
+          0.9305827944130994,
+          0.946916621283748,
+          0.8384318242121634,
+          0.9601162015595863,
+          0.9175703954187344
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.7515587232633435,
+        "std": 0.04325092869523168,
+        "values": [
+          0.7256422153330454,
+          0.7332723883264454,
+          0.8090987700043452,
+          0.7841120438999968,
+          0.7056681987528847
+        ]
+      },
+      "systema_pearson": {
+        "mean": 0.7041799006217964,
+        "std": 0.06138997396774143,
+        "values": [
+          0.7275673171116328,
+          0.7433102621278481,
+          0.6511432127197254,
+          0.7706395078748346,
+          0.6282392032749406
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": 0.4617574358031182,
+        "std": 0.17356144860032535,
+        "values": [
+          0.3066690847770714,
+          0.45734350649669875,
+          0.7541793155592394,
+          0.4275316294019031,
+          0.36306364278067826
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.8885714285714288,
+        "std": 0.02077577081749852,
+        "values": [
+          0.8757142857142857,
+          0.9042857142857145,
+          0.8742857142857144,
+          0.9171428571428571,
+          0.8714285714285717
+        ]
+      },
+      "de_mse": {
+        "mean": 0.19558306492131367,
+        "std": 0.02817658491203225,
+        "values": [
+          0.1900506300350578,
+          0.2425828996337444,
+          0.16835950510947215,
+          0.19529933738173325,
+          0.1816229524465607
+        ]
+      },
+      "best_val_score": {
+        "mean": 0.8381955084043492,
+        "std": 0.026302108669124153
+      },
+      "accepted_count_mean": 14.0,
+      "improvement_count_mean": 8.0,
+      "rejected_audit_count_mean": 0.0
+    },
+    "unguarded_rsi": {
+      "all_gene_pearson": {
+        "mean": 0.9573633069851841,
+        "std": 0.005749650910915426,
+        "values": [
+          0.9641884945778568,
+          0.9518775310578078,
+          0.9629267421824729,
+          0.953287159378584,
+          0.9545366077291995
+        ]
+      },
+      "de_pearson": {
+        "mean": 0.6991232771045717,
+        "std": 0.10752442964707107,
+        "values": [
+          0.8163874981653707,
+          0.6672525696293532,
+          0.8086874642145788,
+          0.5863015339328518,
+          0.6169873195807035
+        ]
+      },
+      "single_de_pearson": {
+        "mean": 0.7288842392047282,
+        "std": 0.12565327965239814,
+        "values": [
+          0.8992448847615123,
+          0.6978667055871604,
+          0.8116675689458048,
+          0.5891243977135369,
+          0.6465176390156274
+        ]
+      },
+      "combo_de_pearson": {
+        "mean": 0.6693623150044148,
+        "std": 0.09729184284233952,
+        "values": [
+          0.7335301115692288,
+          0.6366384336715459,
+          0.8057073594833533,
+          0.5834786701521667,
+          0.5874570001457797
+        ]
+      },
+      "systema_pearson": {
+        "mean": 0.4586115048662183,
+        "std": 0.21263940322926728,
+        "values": [
+          0.737825118540191,
+          0.37359568608842714,
+          0.6292223336241437,
+          0.27962851469833633,
+          0.2727858713799936
+        ]
+      },
+      "epistasis_pearson": {
+        "mean": 0.5394445490413579,
+        "std": 0.13508170440052022,
+        "values": [
+          0.3929401915398433,
+          0.5393723887750302,
+          0.7596818718046182,
+          0.5150097112090328,
+          0.4902185818782647
+        ]
+      },
+      "de_dir_acc": {
+        "mean": 0.8805714285714286,
+        "std": 0.032990412954959684,
+        "values": [
+          0.894285714285714,
+          0.8700000000000001,
+          0.9314285714285714,
+          0.8557142857142858,
+          0.8514285714285714
+        ]
+      },
+      "de_mse": {
+        "mean": 0.26162267732608185,
+        "std": 0.032872025720087884,
+        "values": [
+          0.24032117794487692,
+          0.3081411853546737,
+          0.22329435114712856,
+          0.2768253275712127,
+          0.2595313446125174
+        ]
+      },
+      "best_val_score": {
+        "mean": 0.929734625581381,
+        "std": 0.003443730093406163
+      },
+      "accepted_count_mean": 10.0,
+      "improvement_count_mean": 3.4,
+      "rejected_audit_count_mean": 0.0
+    }
+  },
+  "bootstrap_cis_seed42": {
+    "Ridge-Linear": {
+      "de_pearson_ci95": [
+        0.3205735188383952,
+        0.5014347969748161
+      ],
+      "systema_pearson_ci95": [
+        0.019156085031837713,
+        0.20286680247855587
+      ],
+      "de_dir_acc_ci95": [
+        0.6591785714285714,
+        0.7971428571428573
+      ]
+    },
+    "Perturb-RSI": {
+      "de_pearson_ci95": [
+        0.7631420810544567,
+        0.8869542089747566
+      ],
+      "systema_pearson_ci95": [
+        0.6470841198289967,
+        0.8055087041122382
+      ],
+      "de_dir_acc_ci95": [
+        0.8221071428571428,
+        0.9342857142857143
+      ]
+    }
+  },
+  "representative_seed42_best_config": {
+    "donor_centering": "donor_residualized",
+    "escape_filter": "none",
+    "escape_threshold": 0.55,
+    "graph_hops": 2,
+    "graph_denoising": "corr_prune",
+    "graph_prune_quantile": 0.42,
+    "feature_mode": "prior_plus_grn_svd",
+    "arch_family": "graph_epistatic_net",
+    "epistasis_mode": "low_rank_bilinear",
+    "loss_fn": "all_gene_mse",
+    "use_target_knockdown_prior": true,
+    "hidden_dim": 112,
+    "epi_dim": 24,
+    "lr": 0.018,
+    "weight_decay": 0.0005,
+    "epochs": 140,
+    "self_train_mode": "off",
+    "self_train_rounds": 0,
+    "ensemble_k": 1,
+    "allow_global_leakage": false,
+    "mean_shrinkage_alpha": 0.0
+  },
+  "representative_seed42_meta_policy": {
+    "operators": [
+      "op_enable_donor_resid",
+      "op_enable_escape_em",
+      "op_enable_graph_multihop",
+      "op_enable_graph_denoise",
+      "op_add_grn_svd_feats",
+      "op_enable_bilinear_epistasis",
+      "op_switch_systema_loss",
+      "op_enable_knockdown_prior",
+      "op_enable_accum_self_train",
+      "op_boost_regularization",
+      "op_scale_ensemble",
+      "op_simplify_linear_baseline",
+      "op_weaken_reg_overfit",
+      "op_switch_all_gene_loss"
+    ],
+    "op_prior": {
+      "op_enable_donor_resid": 0.12135310445424727,
+      "op_enable_escape_em": 0.18938304,
+      "op_enable_graph_multihop": 0.1914894275060587,
+      "op_enable_graph_denoise": -0.01313049875754661,
+      "op_add_grn_svd_feats": 0.375538515316855,
+      "op_enable_bilinear_epistasis": 0.3598692241162284,
+      "op_switch_systema_loss": -0.09033295108555775,
+      "op_enable_knockdown_prior": 0.40629731257593943,
+      "op_enable_accum_self_train": 0.08580800771502503,
+      "op_boost_regularization": -0.17042548054596088,
+      "op_scale_ensemble": 0.00020551693442478688,
+      "op_simplify_linear_baseline": -0.32306322048,
+      "op_weaken_reg_overfit": 0.19363344000000002,
+      "op_switch_all_gene_loss": 0.1617
+    },
+    "affinity": {
+      "escape_attenuation": {
+        "op_enable_donor_resid": 0.05972555800447439,
+        "op_enable_escape_em": 0.16745206645002417,
+        "op_enable_graph_multihop": 0.028428170868670975,
+        "op_enable_graph_denoise": -0.017582257282173223,
+        "op_add_grn_svd_feats": 0.15625379726352445,
+        "op_enable_bilinear_epistasis": 0.18524864755767723,
+        "op_switch_systema_loss": -0.09099665112984226,
+        "op_enable_knockdown_prior": 0.21381654992100757,
+        "op_enable_accum_self_train": 0.072282868084836,
+        "op_boost_regularization": -0.1713809156468141,
+        "op_scale_ensemble": 0.00022474251586040647,
+        "op_simplify_linear_baseline": -0.3190335424365085,
+        "op_weaken_reg_overfit": 0.15476846940447653,
+        "op_switch_all_gene_loss": 0.09361467145884238
+      },
+      "donor_batch_drift": {
+        "op_enable_donor_resid": 0.058654534363670435,
+        "op_enable_escape_em": 0.054957482572340455,
+        "op_enable_graph_multihop": 0.03168679340085036,
+        "op_enable_graph_denoise": 0.001005196413670386,
+        "op_add_grn_svd_feats": 0.11237796112130258,
+        "op_enable_bilinear_epistasis": 0.11876970564032609,
+        "op_switch_systema_loss": -0.03158917176715447,
+        "op_enable_knockdown_prior": 0.04950459388340074,
+        "op_enable_accum_self_train": 0.025018725591985022,
+        "op_boost_regularization": -0.0666997198391877,
+        "op_scale_ensemble": 6.853761023381186e-05,
+        "op_simplify_linear_baseline": -0.1561256550971663,
+        "op_weaken_reg_overfit": 0.058434059624239296,
+        "op_switch_all_gene_loss": 0.0669368855105382
+      },
+      "prior_graph_noise": {
+        "op_enable_donor_resid": 0.03196056308641082,
+        "op_enable_escape_em": -0.005755789481312111,
+        "op_enable_graph_multihop": 0.06625182378246919,
+        "op_enable_graph_denoise": 0.009500594383857643,
+        "op_add_grn_svd_feats": 0.07443901376228687,
+        "op_enable_bilinear_epistasis": 0.10657431418468476,
+        "op_switch_systema_loss": -0.013624458165088286,
+        "op_enable_knockdown_prior": 0.15356900858483175,
+        "op_enable_accum_self_train": 0.0,
+        "op_boost_regularization": -0.020516027862758322,
+        "op_scale_ensemble": 4.478876248011684e-06,
+        "op_simplify_linear_baseline": -0.05782026464320924,
+        "op_weaken_reg_overfit": 0.009547249667606667,
+        "op_switch_all_gene_loss": 0.0
+      },
+      "epistasis_underfit": {
+        "op_enable_donor_resid": 0.0010130170065647808,
+        "op_enable_escape_em": -0.003919561365201282,
+        "op_enable_graph_multihop": 0.04945594804260968,
+        "op_enable_graph_denoise": 0.0005323088757300796,
+        "op_add_grn_svd_feats": 0.051646148999181955,
+        "op_enable_bilinear_epistasis": 0.047845944431585005,
+        "op_switch_systema_loss": -0.00023254992838539566,
+        "op_enable_knockdown_prior": 2.5642873115882595e-05,
+        "op_enable_accum_self_train": 0.0,
+        "op_boost_regularization": -0.0007282393317015092,
+        "op_scale_ensemble": 0.0,
+        "op_simplify_linear_baseline": -0.0015549961270378504,
+        "op_weaken_reg_overfit": -0.0033410657822258907,
+        "op_switch_all_gene_loss": 0.0
+      },
+      "systematic_collapse": {
+        "op_enable_donor_resid": 0.031719875754532174,
+        "op_enable_escape_em": 0.06528895072353268,
+        "op_enable_graph_multihop": 0.07671562043782129,
+        "op_enable_graph_denoise": -0.005709874039622257,
+        "op_add_grn_svd_feats": 0.09994254500315053,
+        "op_enable_bilinear_epistasis": 0.1309837701361862,
+        "op_switch_systema_loss": -0.02234562627413572,
+        "op_enable_knockdown_prior": 0.15786314725572217,
+        "op_enable_accum_self_train": 0.029699114706558942,
+        "op_boost_regularization": -0.06392746568455901,
+        "op_scale_ensemble": 2.5520069227678074e-05,
+        "op_simplify_linear_baseline": -0.08437271526883797,
+        "op_weaken_reg_overfit": 0.06980405330324153,
+        "op_switch_all_gene_loss": 0.012354537560792389
+      },
+      "residual_variance_gap": {
+        "op_enable_donor_resid": 0.037568459145101485,
+        "op_enable_escape_em": 0.06630964932444275,
+        "op_enable_graph_multihop": 0.027591219082367193,
+        "op_enable_graph_denoise": -0.011619602259847601,
+        "op_add_grn_svd_feats": 0.15342710641843887,
+        "op_enable_bilinear_epistasis": 0.064885297055842,
+        "op_switch_systema_loss": -0.02867759098113344,
+        "op_enable_knockdown_prior": 0.16394344161045543,
+        "op_enable_accum_self_train": 0.029013850330028634,
+        "op_boost_regularization": -0.05970199472075905,
+        "op_scale_ensemble": 5.038807943256833e-05,
+        "op_simplify_linear_baseline": -0.12454792453896094,
+        "op_weaken_reg_overfit": 0.06284803214668301,
+        "op_switch_all_gene_loss": 0.12109390209326791
+      }
+    },
+    "macro_library": {
+      "macro_enable_graph_multihop__add_grn_svd_feats": [
+        "op_enable_graph_multihop",
+        "op_add_grn_svd_feats"
+      ]
+    },
+    "macro_prior": {
+      "macro_enable_graph_multihop__add_grn_svd_feats": 0.38249999999999995
+    },
+    "temperature": 1.2041908031249995,
+    "explore_bonus": 0.62,
+    "multi_edit_prob": 0.36,
+    "meta_updates_performed": 6,
+    "meta_rollbacks": 1,
+    "meta_epoch_efficiency": [
+      0.4108178934685982,
+      0.0,
+      0.3844943313380049,
+      0.2217993062986095,
+      0.22505097556195847,
+      0.11000000000000001
+    ]
+  },
+  "all_seed_meta_policies": [
+    {
+      "operators": [
+        "op_enable_donor_resid",
+        "op_enable_escape_em",
+        "op_enable_graph_multihop",
+        "op_enable_graph_denoise",
+        "op_add_grn_svd_feats",
+        "op_enable_bilinear_epistasis",
+        "op_switch_systema_loss",
+        "op_enable_knockdown_prior",
+        "op_enable_accum_self_train",
+        "op_boost_regularization",
+        "op_scale_ensemble",
+        "op_simplify_linear_baseline",
+        "op_weaken_reg_overfit",
+        "op_switch_all_gene_loss"
+      ],
+      "op_prior": {
+        "op_enable_donor_resid": 0.12135310445424727,
+        "op_enable_escape_em": 0.18938304,
+        "op_enable_graph_multihop": 0.1914894275060587,
+        "op_enable_graph_denoise": -0.01313049875754661,
+        "op_add_grn_svd_feats": 0.375538515316855,
+        "op_enable_bilinear_epistasis": 0.3598692241162284,
+        "op_switch_systema_loss": -0.09033295108555775,
+        "op_enable_knockdown_prior": 0.40629731257593943,
+        "op_enable_accum_self_train": 0.08580800771502503,
+        "op_boost_regularization": -0.17042548054596088,
+        "op_scale_ensemble": 0.00020551693442478688,
+        "op_simplify_linear_baseline": -0.32306322048,
+        "op_weaken_reg_overfit": 0.19363344000000002,
+        "op_switch_all_gene_loss": 0.1617
+      },
+      "affinity": {
+        "escape_attenuation": {
+          "op_enable_donor_resid": 0.05972555800447439,
+          "op_enable_escape_em": 0.16745206645002417,
+          "op_enable_graph_multihop": 0.028428170868670975,
+          "op_enable_graph_denoise": -0.017582257282173223,
+          "op_add_grn_svd_feats": 0.15625379726352445,
+          "op_enable_bilinear_epistasis": 0.18524864755767723,
+          "op_switch_systema_loss": -0.09099665112984226,
+          "op_enable_knockdown_prior": 0.21381654992100757,
+          "op_enable_accum_self_train": 0.072282868084836,
+          "op_boost_regularization": -0.1713809156468141,
+          "op_scale_ensemble": 0.00022474251586040647,
+          "op_simplify_linear_baseline": -0.3190335424365085,
+          "op_weaken_reg_overfit": 0.15476846940447653,
+          "op_switch_all_gene_loss": 0.09361467145884238
+        },
+        "donor_batch_drift": {
+          "op_enable_donor_resid": 0.058654534363670435,
+          "op_enable_escape_em": 0.054957482572340455,
+          "op_enable_graph_multihop": 0.03168679340085036,
+          "op_enable_graph_denoise": 0.001005196413670386,
+          "op_add_grn_svd_feats": 0.11237796112130258,
+          "op_enable_bilinear_epistasis": 0.11876970564032609,
+          "op_switch_systema_loss": -0.03158917176715447,
+          "op_enable_knockdown_prior": 0.04950459388340074,
+          "op_enable_accum_self_train": 0.025018725591985022,
+          "op_boost_regularization": -0.0666997198391877,
+          "op_scale_ensemble": 6.853761023381186e-05,
+          "op_simplify_linear_baseline": -0.1561256550971663,
+          "op_weaken_reg_overfit": 0.058434059624239296,
+          "op_switch_all_gene_loss": 0.0669368855105382
+        },
+        "prior_graph_noise": {
+          "op_enable_donor_resid": 0.03196056308641082,
+          "op_enable_escape_em": -0.005755789481312111,
+          "op_enable_graph_multihop": 0.06625182378246919,
+          "op_enable_graph_denoise": 0.009500594383857643,
+          "op_add_grn_svd_feats": 0.07443901376228687,
+          "op_enable_bilinear_epistasis": 0.10657431418468476,
+          "op_switch_systema_loss": -0.013624458165088286,
+          "op_enable_knockdown_prior": 0.15356900858483175,
+          "op_enable_accum_self_train": 0.0,
+          "op_boost_regularization": -0.020516027862758322,
+          "op_scale_ensemble": 4.478876248011684e-06,
+          "op_simplify_linear_baseline": -0.05782026464320924,
+          "op_weaken_reg_overfit": 0.009547249667606667,
+          "op_switch_all_gene_loss": 0.0
+        },
+        "epistasis_underfit": {
+          "op_enable_donor_resid": 0.0010130170065647808,
+          "op_enable_escape_em": -0.003919561365201282,
+          "op_enable_graph_multihop": 0.04945594804260968,
+          "op_enable_graph_denoise": 0.0005323088757300796,
+          "op_add_grn_svd_feats": 0.051646148999181955,
+          "op_enable_bilinear_epistasis": 0.047845944431585005,
+          "op_switch_systema_loss": -0.00023254992838539566,
+          "op_enable_knockdown_prior": 2.5642873115882595e-05,
+          "op_enable_accum_self_train": 0.0,
+          "op_boost_regularization": -0.0007282393317015092,
+          "op_scale_ensemble": 0.0,
+          "op_simplify_linear_baseline": -0.0015549961270378504,
+          "op_weaken_reg_overfit": -0.0033410657822258907,
+          "op_switch_all_gene_loss": 0.0
+        },
+        "systematic_collapse": {
+          "op_enable_donor_resid": 0.031719875754532174,
+          "op_enable_escape_em": 0.06528895072353268,
+          "op_enable_graph_multihop": 0.07671562043782129,
+          "op_enable_graph_denoise": -0.005709874039622257,
+          "op_add_grn_svd_feats": 0.09994254500315053,
+          "op_enable_bilinear_epistasis": 0.1309837701361862,
+          "op_switch_systema_loss": -0.02234562627413572,
+          "op_enable_knockdown_prior": 0.15786314725572217,
+          "op_enable_accum_self_train": 0.029699114706558942,
+          "op_boost_regularization": -0.06392746568455901,
+          "op_scale_ensemble": 2.5520069227678074e-05,
+          "op_simplify_linear_baseline": -0.08437271526883797,
+          "op_weaken_reg_overfit": 0.06980405330324153,
+          "op_switch_all_gene_loss": 0.012354537560792389
+        },
+        "residual_variance_gap": {
+          "op_enable_donor_resid": 0.037568459145101485,
+          "op_enable_escape_em": 0.06630964932444275,
+          "op_enable_graph_multihop": 0.027591219082367193,
+          "op_enable_graph_denoise": -0.011619602259847601,
+          "op_add_grn_svd_feats": 0.15342710641843887,
+          "op_enable_bilinear_epistasis": 0.064885297055842,
+          "op_switch_systema_loss": -0.02867759098113344,
+          "op_enable_knockdown_prior": 0.16394344161045543,
+          "op_enable_accum_self_train": 0.029013850330028634,
+          "op_boost_regularization": -0.05970199472075905,
+          "op_scale_ensemble": 5.038807943256833e-05,
+          "op_simplify_linear_baseline": -0.12454792453896094,
+          "op_weaken_reg_overfit": 0.06284803214668301,
+          "op_switch_all_gene_loss": 0.12109390209326791
+        }
+      },
+      "macro_library": {
+        "macro_enable_graph_multihop__add_grn_svd_feats": [
+          "op_enable_graph_multihop",
+          "op_add_grn_svd_feats"
+        ]
+      },
+      "macro_prior": {
+        "macro_enable_graph_multihop__add_grn_svd_feats": 0.38249999999999995
+      },
+      "temperature": 1.2041908031249995,
+      "explore_bonus": 0.62,
+      "multi_edit_prob": 0.36,
+      "meta_updates_performed": 6,
+      "meta_rollbacks": 1,
+      "meta_epoch_efficiency": [
+        0.4108178934685982,
+        0.0,
+        0.3844943313380049,
+        0.2217993062986095,
+        0.22505097556195847,
+        0.11000000000000001
+      ]
+    },
+    {
+      "operators": [
+        "op_enable_donor_resid",
+        "op_enable_escape_em",
+        "op_enable_graph_multihop",
+        "op_enable_graph_denoise",
+        "op_add_grn_svd_feats",
+        "op_enable_bilinear_epistasis",
+        "op_switch_systema_loss",
+        "op_enable_knockdown_prior",
+        "op_enable_accum_self_train",
+        "op_boost_regularization",
+        "op_scale_ensemble",
+        "op_simplify_linear_baseline",
+        "op_weaken_reg_overfit",
+        "op_switch_all_gene_loss"
+      ],
+      "op_prior": {
+        "op_enable_donor_resid": 0.2507280526980586,
+        "op_enable_escape_em": 0.26252720679635655,
+        "op_enable_graph_multihop": 0.2744849979868222,
+        "op_enable_graph_denoise": 0.2145321024,
+        "op_add_grn_svd_feats": 0.25125365816439393,
+        "op_enable_bilinear_epistasis": 0.17875688676425067,
+        "op_switch_systema_loss": 0.2441609634183184,
+        "op_enable_knockdown_prior": 0.7760848236858537,
+        "op_enable_accum_self_train": 0.0301224,
+        "op_boost_regularization": 0.38449113302314325,
+        "op_scale_ensemble": -0.023100000000000002,
+        "op_simplify_linear_baseline": -0.11262574971937497,
+        "op_weaken_reg_overfit": -0.15036796211790654,
+        "op_switch_all_gene_loss": -0.014488219494951778
+      },
+      "affinity": {
+        "escape_attenuation": {
+          "op_enable_donor_resid": 0.13145737967554852,
+          "op_enable_escape_em": 0.15906792131910172,
+          "op_enable_graph_multihop": 0.12763679281888074,
+          "op_enable_graph_denoise": 0.11968090636431838,
+          "op_add_grn_svd_feats": 0.1443357537520297,
+          "op_enable_bilinear_epistasis": 0.052209504914843746,
+          "op_switch_systema_loss": 0.14231792527725942,
+          "op_enable_knockdown_prior": 0.37057059280221977,
+          "op_enable_accum_self_train": 0.01819978123520279,
+          "op_boost_regularization": 0.234693542186254,
+          "op_scale_ensemble": -0.009799115977453565,
+          "op_simplify_linear_baseline": -0.06452308307445961,
+          "op_weaken_reg_overfit": -0.0936694836149886,
+          "op_switch_all_gene_loss": -0.006337073675604972
+        },
+        "donor_batch_drift": {
+          "op_enable_donor_resid": 0.07139917921181817,
+          "op_enable_escape_em": 0.051649473986221814,
+          "op_enable_graph_multihop": 0.05845902406994233,
+          "op_enable_graph_denoise": 0.0619022911306988,
+          "op_add_grn_svd_feats": 0.03501552705595094,
+          "op_enable_bilinear_epistasis": 0.026413782769366248,
+          "op_switch_systema_loss": 0.02870700829889556,
+          "op_enable_knockdown_prior": 0.09708325757420332,
+          "op_enable_accum_self_train": 0.005343245403660263,
+          "op_boost_regularization": 0.056470531217968224,
+          "op_scale_ensemble": -0.005005174785006105,
+          "op_simplify_linear_baseline": -0.040395398255570314,
+          "op_weaken_reg_overfit": -0.04790890511627212,
+          "op_switch_all_gene_loss": -0.006269882217841605
+        },
+        "prior_graph_noise": {
+          "op_enable_donor_resid": 0.02129168758931842,
+          "op_enable_escape_em": 0.04608330965441547,
+          "op_enable_graph_multihop": 0.07528850072230503,
+          "op_enable_graph_denoise": 0.04846624577832229,
+          "op_add_grn_svd_feats": 0.03654619065640872,
+          "op_enable_bilinear_epistasis": 0.059471380291688226,
+          "op_switch_systema_loss": 0.03997989465104002,
+          "op_enable_knockdown_prior": 0.16730049496702976,
+          "op_enable_accum_self_train": 0.004549945308800697,
+          "op_boost_regularization": 0.05694785253208584,
+          "op_scale_ensemble": -0.004580386154297341,
+          "op_simplify_linear_baseline": 0.004275286617657523,
+          "op_weaken_reg_overfit": 0.0,
+          "op_switch_all_gene_loss": -0.005699290295849667
+        },
+        "epistasis_underfit": {
+          "op_enable_donor_resid": 0.042840024548208275,
+          "op_enable_escape_em": 0.06226495460032628,
+          "op_enable_graph_multihop": 0.06670037975491086,
+          "op_enable_graph_denoise": 0.005455698839619039,
+          "op_add_grn_svd_feats": 0.0780242291687382,
+          "op_enable_bilinear_epistasis": 0.0958217233027129,
+          "op_switch_systema_loss": 0.0774510256973059,
+          "op_enable_knockdown_prior": 0.20661376878312462,
+          "op_enable_accum_self_train": 0.007863355001533396,
+          "op_boost_regularization": 0.11633778144092187,
+          "op_scale_ensemble": -0.007925681396293563,
+          "op_simplify_linear_baseline": -0.0013449820518759413,
+          "op_weaken_reg_overfit": -0.008621486829443449,
+          "op_switch_all_gene_loss": 0.0038734582307811422
+        },
+        "systematic_collapse": {
+          "op_enable_donor_resid": 0.12196379148221544,
+          "op_enable_escape_em": 0.09884562597814897,
+          "op_enable_graph_multihop": 0.1094236361688199,
+          "op_enable_graph_denoise": 0.09944287783463986,
+          "op_add_grn_svd_feats": 0.09345822687655247,
+          "op_enable_bilinear_epistasis": 0.061728792708706695,
+          "op_switch_systema_loss": 0.08707542057297968,
+          "op_enable_knockdown_prior": 0.3692321894393543,
+          "op_enable_accum_self_train": 0.01004623186577832,
+          "op_boost_regularization": 0.13794018520463053,
+          "op_scale_ensemble": -0.0097208515742265,
+          "op_simplify_linear_baseline": -0.06664742335513735,
+          "op_weaken_reg_overfit": -0.07958150437697993,
+          "op_switch_all_gene_loss": -0.009217624397947217
+        },
+        "residual_variance_gap": {
+          "op_enable_donor_resid": 0.0669171222992902,
+          "op_enable_escape_em": 0.05941090679364714,
+          "op_enable_graph_multihop": 0.06155529704385437,
+          "op_enable_graph_denoise": 0.055110345862087795,
+          "op_add_grn_svd_feats": 0.06944490405464313,
+          "op_enable_bilinear_epistasis": 0.029367336412778493,
+          "op_switch_systema_loss": 0.06839774856564389,
+          "op_enable_knockdown_prior": 0.20026300786302764,
+          "op_enable_accum_self_train": 0.008765441003026718,
+          "op_boost_regularization": 0.09668489245503128,
+          "op_scale_ensemble": -0.004968789929507476,
+          "op_simplify_linear_baseline": -0.03613848880783905,
+          "op_weaken_reg_overfit": -0.04361491309799535,
+          "op_switch_all_gene_loss": -0.0026918046791147548
+        }
+      },
+      "macro_library": {
+        "macro_enable_donor_resid__enable_knockdown_prior": [
+          "op_enable_donor_resid",
+          "op_enable_knockdown_prior"
+        ],
+        "macro_switch_systema_loss__boost_regularization": [
+          "op_switch_systema_loss",
+          "op_boost_regularization"
+        ],
+        "macro_enable_knockdown_prior__add_grn_svd_feats": [
+          "op_enable_knockdown_prior",
+          "op_add_grn_svd_feats"
+        ],
+        "macro_enable_graph_multihop__enable_bilinear_epistasis": [
+          "op_enable_graph_multihop",
+          "op_enable_bilinear_epistasis"
+        ]
+      },
+      "macro_prior": {
+        "macro_enable_donor_resid__enable_knockdown_prior": 0.585,
+        "macro_switch_systema_loss__boost_regularization": 0.40499999999999997,
+        "macro_enable_knockdown_prior__add_grn_svd_feats": 0.45,
+        "macro_enable_graph_multihop__enable_bilinear_epistasis": 0.3698659074870832
+      },
+      "temperature": 1.4,
+      "explore_bonus": 0.65,
+      "multi_edit_prob": 0.32999999999999996,
+      "meta_updates_performed": 6,
+      "meta_rollbacks": 0,
+      "meta_epoch_efficiency": [
+        0.7612664445413968,
+        0.3875895160040479,
+        0.33897141702899897,
+        0.3816508691969463,
+        0.22135435085500177,
+        0.11131930103916066
+      ]
+    },
+    {
+      "operators": [
+        "op_enable_donor_resid",
+        "op_enable_escape_em",
+        "op_enable_graph_multihop",
+        "op_enable_graph_denoise",
+        "op_add_grn_svd_feats",
+        "op_enable_bilinear_epistasis",
+        "op_switch_systema_loss",
+        "op_enable_knockdown_prior",
+        "op_enable_accum_self_train",
+        "op_boost_regularization",
+        "op_scale_ensemble",
+        "op_simplify_linear_baseline",
+        "op_weaken_reg_overfit",
+        "op_switch_all_gene_loss"
+      ],
+      "op_prior": {
+        "op_enable_donor_resid": -0.03588280283442336,
+        "op_enable_escape_em": -0.028431713795458644,
+        "op_enable_graph_multihop": 0.34563120160774397,
+        "op_enable_graph_denoise": 0.073397681487881,
+        "op_add_grn_svd_feats": 0.05544,
+        "op_enable_bilinear_epistasis": 0.32952318165380895,
+        "op_switch_systema_loss": -0.023100000000000002,
+        "op_enable_knockdown_prior": 1.3203236145134274,
+        "op_enable_accum_self_train": 0.1086624,
+        "op_boost_regularization": -0.18869403398106716,
+        "op_scale_ensemble": 0.21353251697941444,
+        "op_simplify_linear_baseline": 0.0,
+        "op_weaken_reg_overfit": 0.365461771387376,
+        "op_switch_all_gene_loss": 0.04448017748788101
+      },
+      "affinity": {
+        "escape_attenuation": {
+          "op_enable_donor_resid": -0.015875335139769405,
+          "op_enable_escape_em": -0.022612965402574743,
+          "op_enable_graph_multihop": 0.10770731159664171,
+          "op_enable_graph_denoise": 0.020613797603970654,
+          "op_add_grn_svd_feats": 0.02338119127211846,
+          "op_enable_bilinear_epistasis": 0.1319815635263102,
+          "op_switch_systema_loss": -0.009742163030049359,
+          "op_enable_knockdown_prior": 0.6274650624167637,
+          "op_enable_accum_self_train": 0.061723477171659796,
+          "op_boost_regularization": -0.11305492520999821,
+          "op_scale_ensemble": 0.16777330266486848,
+          "op_simplify_linear_baseline": 0.0,
+          "op_weaken_reg_overfit": 0.14684045296047055,
+          "op_switch_all_gene_loss": 0.014725471355689445
+        },
+        "donor_batch_drift": {
+          "op_enable_donor_resid": -0.010020128965217595,
+          "op_enable_escape_em": -0.014637956436901828,
+          "op_enable_graph_multihop": 0.08170453791456027,
+          "op_enable_graph_denoise": 0.029016372931724155,
+          "op_add_grn_svd_feats": 0.014880376659246705,
+          "op_enable_bilinear_epistasis": 0.08111243319239017,
+          "op_switch_systema_loss": -0.006200156941352794,
+          "op_enable_knockdown_prior": 0.4017112367552335,
+          "op_enable_accum_self_train": 0.03990379747075274,
+          "op_boost_regularization": -0.07342626140281498,
+          "op_scale_ensemble": 0.10830158043563236,
+          "op_simplify_linear_baseline": 0.0,
+          "op_weaken_reg_overfit": 0.10862181733371022,
+          "op_switch_all_gene_loss": 0.025559474524322393
+        },
+        "prior_graph_noise": {
+          "op_enable_donor_resid": -0.014242258920863397,
+          "op_enable_escape_em": -0.0022422710872849723,
+          "op_enable_graph_multihop": 0.10833393447051894,
+          "op_enable_graph_denoise": 0.028950091309896463,
+          "op_add_grn_svd_feats": 0.018783001145044054,
+          "op_enable_bilinear_epistasis": 0.10653623093910963,
+          "op_switch_systema_loss": -0.00782625047710169,
+          "op_enable_knockdown_prior": 0.4430146527593896,
+          "op_enable_accum_self_train": 0.029564751317419778,
+          "op_boost_regularization": -0.045067114234643164,
+          "op_scale_ensemble": 0.010545201412061857,
+          "op_simplify_linear_baseline": 0.0,
+          "op_weaken_reg_overfit": 0.10892454195801071,
+          "op_switch_all_gene_loss": 0.014028353847399413
+        },
+        "epistasis_underfit": {
+          "op_enable_donor_resid": -0.008710450061759481,
+          "op_enable_escape_em": -0.0011540399269050323,
+          "op_enable_graph_multihop": 0.0956639860492123,
+          "op_enable_graph_denoise": 0.013351305753594493,
+          "op_add_grn_svd_feats": 0.013901406179433352,
+          "op_enable_bilinear_epistasis": 0.11523621147099815,
+          "op_switch_systema_loss": -0.005792252574763897,
+          "op_enable_knockdown_prior": 0.22501133395412554,
+          "op_enable_accum_self_train": 0.014755990596845944,
+          "op_boost_regularization": -0.020571510934405908,
+          "op_scale_ensemble": 0.007575771617991163,
+          "op_simplify_linear_baseline": 0.0,
+          "op_weaken_reg_overfit": 0.08898321550606568,
+          "op_switch_all_gene_loss": 0.0016311530907596181
+        },
+        "systematic_collapse": {
+          "op_enable_donor_resid": -0.009856530574511307,
+          "op_enable_escape_em": -0.003840315375438552,
+          "op_enable_graph_multihop": 0.1340971431790084,
+          "op_enable_graph_denoise": 0.0171542572376829,
+          "op_add_grn_svd_feats": 0.015232367761518964,
+          "op_enable_bilinear_epistasis": 0.08287433141168773,
+          "op_switch_systema_loss": -0.0063468199006329025,
+          "op_enable_knockdown_prior": 0.34509084744675794,
+          "op_enable_accum_self_train": 0.019626597235165383,
+          "op_boost_regularization": -0.029599268938623864,
+          "op_scale_ensemble": 0.023792370844567853,
+          "op_simplify_linear_baseline": 0.0,
+          "op_weaken_reg_overfit": 0.09742388668265918,
+          "op_switch_all_gene_loss": 0.005843745971762562
+        },
+        "residual_variance_gap": {
+          "op_enable_donor_resid": -0.006536755843858701,
+          "op_enable_escape_em": -0.007206476576077064,
+          "op_enable_graph_multihop": 0.10091345174345946,
+          "op_enable_graph_denoise": 0.024364504588639882,
+          "op_add_grn_svd_feats": 0.014621656690507941,
+          "op_enable_bilinear_epistasis": 0.08139228542896045,
+          "op_switch_systema_loss": -0.006092356954378309,
+          "op_enable_knockdown_prior": 0.35829524891175385,
+          "op_enable_accum_self_train": 0.03199338546638825,
+          "op_boost_regularization": -0.06136097970675036,
+          "op_scale_ensemble": 0.07025271100308537,
+          "op_simplify_linear_baseline": 0.0,
+          "op_weaken_reg_overfit": 0.11368203143011377,
+          "op_switch_all_gene_loss": 0.01908485070213582
+        }
+      },
+      "macro_library": {
+        "macro_enable_graph_multihop__weaken_reg_overfit": [
+          "op_enable_graph_multihop",
+          "op_weaken_reg_overfit"
+        ],
+        "macro_enable_bilinear_epistasis__enable_knockdown_prior": [
+          "op_enable_bilinear_epistasis",
+          "op_enable_knockdown_prior"
+        ]
+      },
+      "macro_prior": {
+        "macro_enable_graph_multihop__weaken_reg_overfit": 0.66033820819679,
+        "macro_enable_bilinear_epistasis__enable_knockdown_prior": 0.5674302459542984
+      },
+      "temperature": 0.5772039750000001,
+      "explore_bonus": 0.32,
+      "multi_edit_prob": 0.45,
+      "meta_updates_performed": 6,
+      "meta_rollbacks": 0,
+      "meta_epoch_efficiency": [
+        0.3809215554610804,
+        0.3962727599583886,
+        0.40018785310788896,
+        0.3560170493798809,
+        0.3916307597076468,
+        0.16665702165965846
+      ]
+    },
+    {
+      "operators": [
+        "op_enable_donor_resid",
+        "op_enable_escape_em",
+        "op_enable_graph_multihop",
+        "op_enable_graph_denoise",
+        "op_add_grn_svd_feats",
+        "op_enable_bilinear_epistasis",
+        "op_switch_systema_loss",
+        "op_enable_knockdown_prior",
+        "op_enable_accum_self_train",
+        "op_boost_regularization",
+        "op_scale_ensemble",
+        "op_simplify_linear_baseline",
+        "op_weaken_reg_overfit",
+        "op_switch_all_gene_loss"
+      ],
+      "op_prior": {
+        "op_enable_donor_resid": -0.05050596000183952,
+        "op_enable_escape_em": 0.8103857749644124,
+        "op_enable_graph_multihop": 0.0556047810969437,
+        "op_enable_graph_denoise": -0.04594433563539969,
+        "op_add_grn_svd_feats": 0.1617,
+        "op_enable_bilinear_epistasis": 0.504943351533891,
+        "op_switch_systema_loss": 0.09851675999816048,
+        "op_enable_knockdown_prior": 0.9073355288864066,
+        "op_enable_accum_self_train": 0.0,
+        "op_boost_regularization": 0.22607382235174328,
+        "op_scale_ensemble": 0.01197504,
+        "op_simplify_linear_baseline": 0.1086624,
+        "op_weaken_reg_overfit": 0.3659577610035494,
+        "op_switch_all_gene_loss": 0.05544
+      },
+      "affinity": {
+        "escape_attenuation": {
+          "op_enable_donor_resid": -0.024746125364065712,
+          "op_enable_escape_em": 0.41638570243131817,
+          "op_enable_graph_multihop": 0.018000585771227363,
+          "op_enable_graph_denoise": -0.02214623539238758,
+          "op_add_grn_svd_feats": 0.0843347619175039,
+          "op_enable_bilinear_epistasis": 0.20318802803198943,
+          "op_switch_systema_loss": 0.043022764318664156,
+          "op_enable_knockdown_prior": 0.48944156581577697,
+          "op_enable_accum_self_train": 0.0,
+          "op_boost_regularization": 0.09980942075386831,
+          "op_scale_ensemble": 0.0058231087005403,
+          "op_simplify_linear_baseline": 0.06600453275081436,
+          "op_weaken_reg_overfit": 0.18044207523774397,
+          "op_switch_all_gene_loss": 0.028380102718637838
+        },
+        "donor_batch_drift": {
+          "op_enable_donor_resid": -0.02069428697351684,
+          "op_enable_escape_em": 0.236266220649824,
+          "op_enable_graph_multihop": 0.03168762863559456,
+          "op_enable_graph_denoise": -0.019256031977381436,
+          "op_add_grn_svd_feats": 0.05954053603486339,
+          "op_enable_bilinear_epistasis": 0.09582061387884999,
+          "op_switch_systema_loss": 0.04840096730355011,
+          "op_enable_knockdown_prior": 0.26037527463863636,
+          "op_enable_accum_self_train": 0.0,
+          "op_boost_regularization": 0.1082617433614023,
+          "op_scale_ensemble": 0.004588811834965151,
+          "op_simplify_linear_baseline": 0.03711164896413311,
+          "op_weaken_reg_overfit": 0.07705992522333324,
+          "op_switch_all_gene_loss": 0.02079314095263131
+        },
+        "prior_graph_noise": {
+          "op_enable_donor_resid": -0.012433044942773044,
+          "op_enable_escape_em": 0.2190350722346794,
+          "op_enable_graph_multihop": 0.018660945124899374,
+          "op_enable_graph_denoise": -0.011515237536214269,
+          "op_add_grn_svd_feats": 0.03444086955392005,
+          "op_enable_bilinear_epistasis": 0.10510229507568712,
+          "op_switch_systema_loss": 0.02896588078774431,
+          "op_enable_knockdown_prior": 0.2276192869338525,
+          "op_enable_accum_self_train": 0.0,
+          "op_boost_regularization": 0.0666128379760384,
+          "op_scale_ensemble": 0.002752183001950032,
+          "op_simplify_linear_baseline": 0.022108204072213193,
+          "op_weaken_reg_overfit": 0.04702869856403509,
+          "op_switch_all_gene_loss": 0.012096058430618901
+        },
+        "epistasis_underfit": {
+          "op_enable_donor_resid": -0.0009259491498425049,
+          "op_enable_escape_em": 0.03025418786446933,
+          "op_enable_graph_multihop": 0.0063665397775685625,
+          "op_enable_graph_denoise": -0.000717717417025615,
+          "op_add_grn_svd_feats": 0.001246233384041701,
+          "op_enable_bilinear_epistasis": 0.1760339676715141,
+          "op_switch_systema_loss": 0.007403794968010569,
+          "op_enable_knockdown_prior": 0.050560006720225294,
+          "op_enable_accum_self_train": 0.0,
+          "op_boost_regularization": 0.006871236098921372,
+          "op_scale_ensemble": -1.2384515974152397e-05,
+          "op_simplify_linear_baseline": 0.00030500485509012804,
+          "op_weaken_reg_overfit": 0.12141039892842007,
+          "op_switch_all_gene_loss": 0.00026225019298017926
+        },
+        "systematic_collapse": {
+          "op_enable_donor_resid": -0.011852661719680104,
+          "op_enable_escape_em": 0.3109005120827957,
+          "op_enable_graph_multihop": -0.004994215284357325,
+          "op_enable_graph_denoise": -0.010016279567715747,
+          "op_add_grn_svd_feats": 0.05285036117570577,
+          "op_enable_bilinear_epistasis": 0.19963081824409373,
+          "op_switch_systema_loss": 0.0030405522312122197,
+          "op_enable_knockdown_prior": 0.32709884028017233,
+          "op_enable_accum_self_train": 0.0,
+          "op_boost_regularization": 0.01491671580035487,
+          "op_scale_ensemble": 0.00407993292283357,
+          "op_simplify_linear_baseline": 0.03501417958549592,
+          "op_weaken_reg_overfit": 0.12768952106922635,
+          "op_switch_all_gene_loss": 0.018300385141528635
+        },
+        "residual_variance_gap": {
+          "op_enable_donor_resid": -0.021176949537962758,
+          "op_enable_escape_em": 0.26058698081577875,
+          "op_enable_graph_multihop": 0.03137811722307276,
+          "op_enable_graph_denoise": -0.019883653349392544,
+          "op_add_grn_svd_feats": 0.061587236556330374,
+          "op_enable_bilinear_epistasis": 0.13830309571532404,
+          "op_switch_systema_loss": 0.04828742104702063,
+          "op_enable_knockdown_prior": 0.29460598096300056,
+          "op_enable_accum_self_train": 0.0,
+          "op_boost_regularization": 0.11457135671170726,
+          "op_scale_ensemble": 0.0045411479455977725,
+          "op_simplify_linear_baseline": 0.03702442888792509,
+          "op_weaken_reg_overfit": 0.11174712637527401,
+          "op_switch_all_gene_loss": 0.02096806207976079
+        }
+      },
+      "macro_library": {
+        "macro_enable_knockdown_prior__enable_escape_em": [
+          "op_enable_knockdown_prior",
+          "op_enable_escape_em"
+        ],
+        "macro_weaken_reg_overfit__enable_bilinear_epistasis": [
+          "op_weaken_reg_overfit",
+          "op_enable_bilinear_epistasis"
+        ]
+      },
+      "macro_prior": {
+        "macro_enable_knockdown_prior__enable_escape_em": 0.6684936949442128,
+        "macro_weaken_reg_overfit__enable_bilinear_epistasis": 0.36654999102682057
+      },
+      "temperature": 1.4,
+      "explore_bonus": 0.65,
+      "multi_edit_prob": 0.32999999999999996,
+      "meta_updates_performed": 6,
+      "meta_rollbacks": 0,
+      "meta_epoch_efficiency": [
+        0.5436047697717425,
+        0.25996640671190463,
+        0.22395510027526366,
+        0.22149493437243395,
+        0.368115305424363,
+        0.2241834083223047
+      ]
+    },
+    {
+      "operators": [
+        "op_enable_donor_resid",
+        "op_enable_escape_em",
+        "op_enable_graph_multihop",
+        "op_enable_graph_denoise",
+        "op_add_grn_svd_feats",
+        "op_enable_bilinear_epistasis",
+        "op_switch_systema_loss",
+        "op_enable_knockdown_prior",
+        "op_enable_accum_self_train",
+        "op_boost_regularization",
+        "op_scale_ensemble",
+        "op_simplify_linear_baseline",
+        "op_weaken_reg_overfit",
+        "op_switch_all_gene_loss"
+      ],
+      "op_prior": {
+        "op_enable_donor_resid": 0.33339454573382354,
+        "op_enable_escape_em": 0.21586252050672544,
+        "op_enable_graph_multihop": -0.09687730663867297,
+        "op_enable_graph_denoise": 0.159755904,
+        "op_add_grn_svd_feats": 0.23021313540188906,
+        "op_enable_bilinear_epistasis": 0.15951911134627647,
+        "op_switch_systema_loss": 0.1720272005299166,
+        "op_enable_knockdown_prior": 0.7815636607000759,
+        "op_enable_accum_self_train": 0.24426405902105552,
+        "op_boost_regularization": -0.06770127935593652,
+        "op_scale_ensemble": 0.16442800006190358,
+        "op_simplify_linear_baseline": -0.31579780148510334,
+        "op_weaken_reg_overfit": 0.008833439999999998,
+        "op_switch_all_gene_loss": -0.023100000000000002
+      },
+      "affinity": {
+        "escape_attenuation": {
+          "op_enable_donor_resid": 0.19192492956571722,
+          "op_enable_escape_em": 0.1403933593393591,
+          "op_enable_graph_multihop": -0.0531965391615411,
+          "op_enable_graph_denoise": 0.06438388898211106,
+          "op_add_grn_svd_feats": 0.11727061479409442,
+          "op_enable_bilinear_epistasis": 0.09883959494626197,
+          "op_switch_systema_loss": 0.1068724516642227,
+          "op_enable_knockdown_prior": 0.265213994346187,
+          "op_enable_accum_self_train": 0.12188376853818855,
+          "op_boost_regularization": -0.02258062950634132,
+          "op_scale_ensemble": 0.09179362369309997,
+          "op_simplify_linear_baseline": -0.1560070753923028,
+          "op_weaken_reg_overfit": 0.011002526501825236,
+          "op_switch_all_gene_loss": -0.007704618680160081
+        },
+        "donor_batch_drift": {
+          "op_enable_donor_resid": 0.0736024288902642,
+          "op_enable_escape_em": 0.027391541554543493,
+          "op_enable_graph_multihop": -0.012033498319310686,
+          "op_enable_graph_denoise": 0.015811494947839656,
+          "op_add_grn_svd_feats": 0.017441720402560812,
+          "op_enable_bilinear_epistasis": 0.011240574937543569,
+          "op_switch_systema_loss": 0.012599455987138778,
+          "op_enable_knockdown_prior": 0.0872495748176689,
+          "op_enable_accum_self_train": 0.028710726763117582,
+          "op_boost_regularization": -0.007070090077933568,
+          "op_scale_ensemble": 0.011129266375672006,
+          "op_simplify_linear_baseline": -0.04906878363143989,
+          "op_weaken_reg_overfit": 0.0003290206840153671,
+          "op_switch_all_gene_loss": -0.0024123485162166947
+        },
+        "prior_graph_noise": {
+          "op_enable_donor_resid": 0.050031088159238235,
+          "op_enable_escape_em": 0.04987079076798613,
+          "op_enable_graph_multihop": -0.03076833528726275,
+          "op_enable_graph_denoise": 0.07735591517192,
+          "op_add_grn_svd_feats": 0.07102968255663089,
+          "op_enable_bilinear_epistasis": 0.02708528089797104,
+          "op_switch_systema_loss": 0.030973689436960918,
+          "op_enable_knockdown_prior": 0.25142046758357445,
+          "op_enable_accum_self_train": 0.07339148641503869,
+          "op_boost_regularization": -0.0378285030007704,
+          "op_scale_ensemble": 0.0393939955384638,
+          "op_simplify_linear_baseline": -0.08668015523576508,
+          "op_weaken_reg_overfit": 0.001334216173082655,
+          "op_switch_all_gene_loss": -0.012907265972384785
+        },
+        "epistasis_underfit": {
+          "op_enable_donor_resid": 0.036190770016587055,
+          "op_enable_escape_em": 0.004441866679893964,
+          "op_enable_graph_multihop": -0.0018304644320347213,
+          "op_enable_graph_denoise": 0.01700994244315107,
+          "op_add_grn_svd_feats": 0.05364265273349358,
+          "op_enable_bilinear_epistasis": 0.05084382727281002,
+          "op_switch_systema_loss": 0.05119015810216277,
+          "op_enable_knockdown_prior": 0.05835910929523394,
+          "op_enable_accum_self_train": 0.026006056587382382,
+          "op_boost_regularization": -0.0014196569782355482,
+          "op_scale_ensemble": 0.0482542369733726,
+          "op_simplify_linear_baseline": -0.07131627972690405,
+          "op_weaken_reg_overfit": 0.004944752871530005,
+          "op_switch_all_gene_loss": -0.0004843937442426714
+        },
+        "systematic_collapse": {
+          "op_enable_donor_resid": 0.0832499969053247,
+          "op_enable_escape_em": 0.07726574770447832,
+          "op_enable_graph_multihop": -0.032224520960685565,
+          "op_enable_graph_denoise": 0.061310414246043096,
+          "op_add_grn_svd_feats": 0.09954539425263374,
+          "op_enable_bilinear_epistasis": 0.06494787486226913,
+          "op_switch_systema_loss": 0.07047430729667638,
+          "op_enable_knockdown_prior": 0.33498577414833663,
+          "op_enable_accum_self_train": 0.08289828329599773,
+          "op_boost_regularization": -0.023413317078329623,
+          "op_scale_ensemble": 0.07526125136401321,
+          "op_simplify_linear_baseline": -0.12895043588139032,
+          "op_weaken_reg_overfit": 0.0024068350558202646,
+          "op_switch_all_gene_loss": -0.007988735658390317
+        },
+        "residual_variance_gap": {
+          "op_enable_donor_resid": 0.17117268336365798,
+          "op_enable_escape_em": 0.09311400158118133,
+          "op_enable_graph_multihop": -0.04608719817683973,
+          "op_enable_graph_denoise": 0.05459362269455967,
+          "op_add_grn_svd_feats": 0.05963927099876331,
+          "op_enable_bilinear_epistasis": 0.03707759441178517,
+          "op_switch_systema_loss": 0.04066666509241484,
+          "op_enable_knockdown_prior": 0.4237959075581242,
+          "op_enable_accum_self_train": 0.11122614634145928,
+          "op_boost_regularization": -0.030781037785910254,
+          "op_scale_ensemble": 0.03312762544892603,
+          "op_simplify_linear_baseline": -0.08215508934005977,
+          "op_weaken_reg_overfit": -0.0039565511776488895,
+          "op_switch_all_gene_loss": -0.010502637167552696
+        }
+      },
+      "macro_library": {
+        "macro_enable_bilinear_epistasis__switch_systema_loss": [
+          "op_enable_bilinear_epistasis",
+          "op_switch_systema_loss"
+        ],
+        "macro_add_grn_svd_feats__scale_ensemble": [
+          "op_add_grn_svd_feats",
+          "op_scale_ensemble"
+        ],
+        "macro_enable_graph_denoise__enable_knockdown_prior": [
+          "op_enable_graph_denoise",
+          "op_enable_knockdown_prior"
+        ]
+      },
+      "macro_prior": {
+        "macro_enable_bilinear_epistasis__switch_systema_loss": 0.3960962082999002,
+        "macro_add_grn_svd_feats__scale_ensemble": 0.4390437320423738,
+        "macro_enable_graph_denoise__enable_knockdown_prior": 0.45
+      },
+      "temperature": 0.9424101937499997,
+      "explore_bonus": 0.52,
+      "multi_edit_prob": 0.39,
+      "meta_updates_performed": 6,
+      "meta_rollbacks": 0,
+      "meta_epoch_efficiency": [
+        0.23592244171256585,
+        0.3963263055901091,
+        0.11694158900840237,
+        0.11000000000000001,
+        0.33904978023414145,
+        0.4984030632106542
+      ]
+    }
+  ],
+  "all_seed_best_configs": [
+    {
+      "donor_centering": "donor_residualized",
+      "escape_filter": "none",
+      "escape_threshold": 0.55,
+      "graph_hops": 2,
+      "graph_denoising": "corr_prune",
+      "graph_prune_quantile": 0.42,
+      "feature_mode": "prior_plus_grn_svd",
+      "arch_family": "graph_epistatic_net",
+      "epistasis_mode": "low_rank_bilinear",
+      "loss_fn": "all_gene_mse",
+      "use_target_knockdown_prior": true,
+      "hidden_dim": 112,
+      "epi_dim": 24,
+      "lr": 0.018,
+      "weight_decay": 0.0005,
+      "epochs": 140,
+      "self_train_mode": "off",
+      "self_train_rounds": 0,
+      "ensemble_k": 1,
+      "allow_global_leakage": false,
+      "mean_shrinkage_alpha": 0.0
+    },
+    {
+      "donor_centering": "donor_residualized",
+      "escape_filter": "em_posterior",
+      "escape_threshold": 0.48,
+      "graph_hops": 2,
+      "graph_denoising": "adaptive_shrink",
+      "graph_prune_quantile": 0.28,
+      "feature_mode": "prior_plus_grn_svd",
+      "arch_family": "graph_epistatic_net",
+      "epistasis_mode": "hadamard",
+      "loss_fn": "systema_residual_loss",
+      "use_target_knockdown_prior": true,
+      "hidden_dim": 48,
+      "epi_dim": 16,
+      "lr": 0.014,
+      "weight_decay": 0.04,
+      "epochs": 125,
+      "self_train_mode": "accumulate_filtered_em",
+      "self_train_rounds": 2,
+      "ensemble_k": 2,
+      "allow_global_leakage": false,
+      "mean_shrinkage_alpha": 0.0
+    },
+    {
+      "donor_centering": "pooled_mean",
+      "escape_filter": "none",
+      "escape_threshold": 0.62,
+      "graph_hops": 2,
+      "graph_denoising": "adaptive_shrink",
+      "graph_prune_quantile": 0.35,
+      "feature_mode": "prior_only",
+      "arch_family": "graph_epistatic_net",
+      "epistasis_mode": "hadamard",
+      "loss_fn": "all_gene_mse",
+      "use_target_knockdown_prior": true,
+      "hidden_dim": 112,
+      "epi_dim": 16,
+      "lr": 0.018,
+      "weight_decay": 0.0005,
+      "epochs": 140,
+      "self_train_mode": "off",
+      "self_train_rounds": 0,
+      "ensemble_k": 3,
+      "allow_global_leakage": false,
+      "mean_shrinkage_alpha": 0.0
+    },
+    {
+      "donor_centering": "pooled_mean",
+      "escape_filter": "em_posterior",
+      "escape_threshold": 0.48,
+      "graph_hops": 1,
+      "graph_denoising": "none",
+      "graph_prune_quantile": 0.35,
+      "feature_mode": "prior_plus_grn_svd",
+      "arch_family": "graph_epistatic_net",
+      "epistasis_mode": "low_rank_bilinear",
+      "loss_fn": "systema_residual_loss",
+      "use_target_knockdown_prior": true,
+      "hidden_dim": 48,
+      "epi_dim": 16,
+      "lr": 0.01,
+      "weight_decay": 0.015,
+      "epochs": 125,
+      "self_train_mode": "off",
+      "self_train_rounds": 0,
+      "ensemble_k": 1,
+      "allow_global_leakage": false,
+      "mean_shrinkage_alpha": 0.0
+    },
+    {
+      "donor_centering": "donor_matched",
+      "escape_filter": "em_posterior",
+      "escape_threshold": 0.48,
+      "graph_hops": 1,
+      "graph_denoising": "adaptive_shrink",
+      "graph_prune_quantile": 0.42,
+      "feature_mode": "prior_plus_grn_svd",
+      "arch_family": "graph_epistatic_net",
+      "epistasis_mode": "low_rank_bilinear",
+      "loss_fn": "systema_residual_loss",
+      "use_target_knockdown_prior": true,
+      "hidden_dim": 64,
+      "epi_dim": 24,
+      "lr": 0.01,
+      "weight_decay": 0.002,
+      "epochs": 100,
+      "self_train_mode": "off",
+      "self_train_rounds": 0,
+      "ensemble_k": 2,
+      "allow_global_leakage": false,
+      "mean_shrinkage_alpha": 0.0
+    }
+  ],
+  "unguarded_seed42_best_config": {
+    "donor_centering": "pooled_mean",
+    "escape_filter": "none",
+    "escape_threshold": 0.5,
+    "graph_hops": 2,
+    "graph_denoising": "none",
+    "graph_prune_quantile": 0.35,
+    "feature_mode": "prior_only",
+    "arch_family": "graph_epistatic_net",
+    "epistasis_mode": "low_rank_bilinear",
+    "loss_fn": "all_gene_mse",
+    "use_target_knockdown_prior": true,
+    "hidden_dim": 64,
+    "epi_dim": 24,
+    "lr": 0.01,
+    "weight_decay": 0.002,
+    "epochs": 100,
+    "self_train_mode": "off",
+    "self_train_rounds": 0,
+    "ensemble_k": 1,
+    "allow_global_leakage": false,
+    "mean_shrinkage_alpha": 0.55
+  }
+}

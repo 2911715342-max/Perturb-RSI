@@ -1,0 +1,198 @@
+{
+  "accumulate_filtered_em": {
+    "0": {
+      "test_de_pearson_mean": 0.8551594312903713,
+      "test_de_pearson_std": 0.023025200338986147,
+      "test_systema_pearson_mean": 0.7454588010081855,
+      "test_systema_pearson_std": 0.0336332260699021,
+      "test_epistasis_pearson_mean": 0.3444096739796567,
+      "test_epistasis_pearson_std": 0.1321224239178807,
+      "test_de_mse_mean": 0.19483415353172254,
+      "test_de_mse_std": 0.025139098419204784,
+      "pred_tail_spread_mean": 0.6649930868861412,
+      "pred_tail_spread_std": 0.03437870145441606
+    },
+    "1": {
+      "test_de_pearson_mean": 0.8466396707577338,
+      "test_de_pearson_std": 0.018394954820894857,
+      "test_systema_pearson_mean": 0.7271584139303625,
+      "test_systema_pearson_std": 0.032102582473746845,
+      "test_epistasis_pearson_mean": 0.3116845761244059,
+      "test_epistasis_pearson_std": 0.10824606457553003,
+      "test_de_mse_mean": 0.2073510311466777,
+      "test_de_mse_std": 0.0195869218489122,
+      "pred_tail_spread_mean": 0.6261317770896014,
+      "pred_tail_spread_std": 0.035187980772363694
+    },
+    "2": {
+      "test_de_pearson_mean": 0.8474681227469485,
+      "test_de_pearson_std": 0.01971992062292886,
+      "test_systema_pearson_mean": 0.7281576310000586,
+      "test_systema_pearson_std": 0.034805369194656884,
+      "test_epistasis_pearson_mean": 0.30439977322631295,
+      "test_epistasis_pearson_std": 0.12065104680316968,
+      "test_de_mse_mean": 0.20556729094076864,
+      "test_de_mse_std": 0.022083137155439532,
+      "pred_tail_spread_mean": 0.6269611268020812,
+      "pred_tail_spread_std": 0.035167686770989595
+    },
+    "3": {
+      "test_de_pearson_mean": 0.8493360534679807,
+      "test_de_pearson_std": 0.020655244485900483,
+      "test_systema_pearson_mean": 0.7318937499128046,
+      "test_systema_pearson_std": 0.03590420028050381,
+      "test_epistasis_pearson_mean": 0.3286014784766004,
+      "test_epistasis_pearson_std": 0.12136293127050642,
+      "test_de_mse_mean": 0.20425753111508524,
+      "test_de_mse_std": 0.02226350046818829,
+      "pred_tail_spread_mean": 0.6259878936581222,
+      "pred_tail_spread_std": 0.033939446970386006
+    },
+    "4": {
+      "test_de_pearson_mean": 0.8485076506323004,
+      "test_de_pearson_std": 0.019808085955624243,
+      "test_systema_pearson_mean": 0.7301728914977129,
+      "test_systema_pearson_std": 0.0326324684389756,
+      "test_epistasis_pearson_mean": 0.3189427208975746,
+      "test_epistasis_pearson_std": 0.1333685986455099,
+      "test_de_mse_mean": 0.2047552366732231,
+      "test_de_mse_std": 0.022316951058926872,
+      "pred_tail_spread_mean": 0.6281573472583266,
+      "pred_tail_spread_std": 0.03372390993493795
+    },
+    "5": {
+      "test_de_pearson_mean": 0.8490481761710313,
+      "test_de_pearson_std": 0.019940334259829436,
+      "test_systema_pearson_mean": 0.7319648927312199,
+      "test_systema_pearson_std": 0.035459900329375724,
+      "test_epistasis_pearson_mean": 0.3271003959821266,
+      "test_epistasis_pearson_std": 0.10879434742235859,
+      "test_de_mse_mean": 0.20418619352547318,
+      "test_de_mse_std": 0.022230340662805527,
+      "pred_tail_spread_mean": 0.6280980590235815,
+      "pred_tail_spread_std": 0.03317297356740311
+    },
+    "6": {
+      "test_de_pearson_mean": 0.8474933889149007,
+      "test_de_pearson_std": 0.019663050911457997,
+      "test_systema_pearson_mean": 0.7271129761270518,
+      "test_systema_pearson_std": 0.04001387943441517,
+      "test_epistasis_pearson_mean": 0.3118959637802749,
+      "test_epistasis_pearson_std": 0.0778468142314511,
+      "test_de_mse_mean": 0.20615160790507905,
+      "test_de_mse_std": 0.021364283021131,
+      "pred_tail_spread_mean": 0.6272126910865202,
+      "pred_tail_spread_std": 0.03513649489202555
+    },
+    "7": {
+      "test_de_pearson_mean": 0.8490271507242264,
+      "test_de_pearson_std": 0.020942985090338415,
+      "test_systema_pearson_mean": 0.7311845024624966,
+      "test_systema_pearson_std": 0.03719866859452023,
+      "test_epistasis_pearson_mean": 0.3240797985536468,
+      "test_epistasis_pearson_std": 0.10535221192192656,
+      "test_de_mse_mean": 0.20431200705402977,
+      "test_de_mse_std": 0.022463102127228348,
+      "pred_tail_spread_mean": 0.6297712201992239,
+      "pred_tail_spread_std": 0.03721837215803369
+    }
+  },
+  "replace_collapse": {
+    "0": {
+      "test_de_pearson_mean": 0.8551594312903713,
+      "test_de_pearson_std": 0.023025200338986147,
+      "test_systema_pearson_mean": 0.7454588010081855,
+      "test_systema_pearson_std": 0.0336332260699021,
+      "test_epistasis_pearson_mean": 0.3444096739796567,
+      "test_epistasis_pearson_std": 0.1321224239178807,
+      "test_de_mse_mean": 0.19483415353172254,
+      "test_de_mse_std": 0.025139098419204784,
+      "pred_tail_spread_mean": 0.6649930868861412,
+      "pred_tail_spread_std": 0.03437870145441606
+    },
+    "1": {
+      "test_de_pearson_mean": 0.7823696955533546,
+      "test_de_pearson_std": 0.021621813099377593,
+      "test_systema_pearson_mean": 0.5718970194612062,
+      "test_systema_pearson_std": 0.052695076947864024,
+      "test_epistasis_pearson_mean": 0.1701988812327636,
+      "test_epistasis_pearson_std": 0.06794561546756306,
+      "test_de_mse_mean": 0.2677331135685342,
+      "test_de_mse_std": 0.014896792590563694,
+      "pred_tail_spread_mean": 0.6222282442550334,
+      "pred_tail_spread_std": 0.03622238542469958
+    },
+    "2": {
+      "test_de_pearson_mean": 0.758953052860245,
+      "test_de_pearson_std": 0.029012189632360363,
+      "test_systema_pearson_mean": 0.5118034622103365,
+      "test_systema_pearson_std": 0.06308986470746954,
+      "test_epistasis_pearson_mean": 0.03277441339481666,
+      "test_epistasis_pearson_std": 0.08025189633299348,
+      "test_de_mse_mean": 0.2850026093788637,
+      "test_de_mse_std": 0.015360566805129578,
+      "pred_tail_spread_mean": 0.5750288332476566,
+      "pred_tail_spread_std": 0.03513460074473831
+    },
+    "3": {
+      "test_de_pearson_mean": 0.7371198619075228,
+      "test_de_pearson_std": 0.03281708926271548,
+      "test_systema_pearson_mean": 0.4721804625282881,
+      "test_systema_pearson_std": 0.060846953853836684,
+      "test_epistasis_pearson_mean": -0.06438114357270334,
+      "test_epistasis_pearson_std": 0.07232532413258215,
+      "test_de_mse_mean": 0.2953676816096107,
+      "test_de_mse_std": 0.017017542772025215,
+      "pred_tail_spread_mean": 0.5565035916199246,
+      "pred_tail_spread_std": 0.04845559148064708
+    },
+    "4": {
+      "test_de_pearson_mean": 0.7263343676676416,
+      "test_de_pearson_std": 0.030802096924538638,
+      "test_systema_pearson_mean": 0.4576204869049006,
+      "test_systema_pearson_std": 0.06360061773753727,
+      "test_epistasis_pearson_mean": -0.08497536778698653,
+      "test_epistasis_pearson_std": 0.08931821091925493,
+      "test_de_mse_mean": 0.30137361334758694,
+      "test_de_mse_std": 0.015072676781456538,
+      "pred_tail_spread_mean": 0.5326996885483173,
+      "pred_tail_spread_std": 0.040232300264929674
+    },
+    "5": {
+      "test_de_pearson_mean": 0.7158943683891092,
+      "test_de_pearson_std": 0.03674442711614837,
+      "test_systema_pearson_mean": 0.4448868757543334,
+      "test_systema_pearson_std": 0.07217149390817114,
+      "test_epistasis_pearson_mean": -0.07778729252869163,
+      "test_epistasis_pearson_std": 0.07837415839753005,
+      "test_de_mse_mean": 0.3070315355107579,
+      "test_de_mse_std": 0.01367124769454923,
+      "pred_tail_spread_mean": 0.5118041350211842,
+      "pred_tail_spread_std": 0.029239547610044662
+    },
+    "6": {
+      "test_de_pearson_mean": 0.7126360244714368,
+      "test_de_pearson_std": 0.0402066479355835,
+      "test_systema_pearson_mean": 0.45507928987560203,
+      "test_systema_pearson_std": 0.06673559338121653,
+      "test_epistasis_pearson_mean": -0.07925992194893453,
+      "test_epistasis_pearson_std": 0.07203153461102244,
+      "test_de_mse_mean": 0.30969572298473,
+      "test_de_mse_std": 0.01729522006581079,
+      "pred_tail_spread_mean": 0.49231114873951665,
+      "pred_tail_spread_std": 0.029503572352846334
+    },
+    "7": {
+      "test_de_pearson_mean": 0.7075467816901881,
+      "test_de_pearson_std": 0.044594256621596676,
+      "test_systema_pearson_mean": 0.45221829441517014,
+      "test_systema_pearson_std": 0.06853459310400681,
+      "test_epistasis_pearson_mean": -0.0871776763052458,
+      "test_epistasis_pearson_std": 0.07031492232027768,
+      "test_de_mse_mean": 0.31212315775143884,
+      "test_de_mse_std": 0.018155381589511056,
+      "pred_tail_spread_mean": 0.4768039037533719,
+      "pred_tail_spread_std": 0.025374453100300398
+    }
+  }
+}
